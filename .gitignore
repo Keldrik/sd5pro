@@ -1,0 +1,9 @@
+.env
+sd5pro
+img/
+*.jpg
+*.jpeg
+*.png
+*.webp
+.DS_Store
+.idea/
